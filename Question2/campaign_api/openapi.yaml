@@ -1,0 +1,28 @@
+openapi: 3.0.0
+info:
+  title: Campaign API
+  version: 1.0.0
+
+paths:
+  /auth/login:
+    post:
+      summary: Login
+      requestBody:
+        required: true
+      responses:
+        200:
+          description: JWT token
+
+  /campaigns:
+    get:
+      summary: Get all campaigns
+    post:
+      summary: Create campaign
+
+  /campaigns/{id}:
+    get:
+      summary: Get campaign
+    put:
+      summary: Update campaign
+    delete:
+      summary: Soft delete
